@@ -60,7 +60,7 @@ Executes an HTTP GET request to the specified URL.
 #### Example
 {: .no_toc } 
 ```javascript
-var result = http().get("http://api.fixer.io/latest?base=USD");
+var result = http().get("https://allratestoday.com/api/compat/exchangeratesapi/latest?base=USD");
 log("Response code: " + result.code);
 log("Response body: " + result.body);
 ```
